@@ -1,0 +1,19 @@
+Source: rdbtools
+Section: python
+Priority: optional
+Maintainer: KERN packaging <packaging@kernsuite.info>
+Build-Depends: debhelper-compat (= 13),
+               dh-python,
+               python3-all,
+               python3-setuptools,
+               python3-redis
+Standards-Version: 4.7.2.0
+
+Package: python3-rdbtools
+Architecture: all
+Depends: ${python3:Depends}, ${misc:Depends}, python3-redis
+Description: Utilities to convert Redis RDB files to JSON or SQL formats
+ Rdbtools is a parser for Redis' dump.rdb files. The parser generates 
+ events similar to an XML SAX parser, and is very efficient memory-wise.
+ .
+ This package provides the Python 3 module and CLI tools like rdb.

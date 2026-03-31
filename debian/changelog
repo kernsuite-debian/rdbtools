@@ -1,0 +1,7 @@
+rdbtools (0.1.15-1kern1) noble; urgency=low
+
+  [ Athanaseus Javas Ramaila ]
+  * Initial release
+  * Build for noble
+
+ -- KERN packaging <packaging@kernsuite.info>  Tue, 31 Mar 2026 12:49:31 +0200
